@@ -19,14 +19,15 @@
 2.  GPS-based tracking: Always positions the antenna so that it points directly to the mutlicopter providing the highest video link quality. Supported protocols: AeroQuad (v3.2) and Mikrokopter (v2.06)
 
 * Voltage measurement of ground station's LiPo
-* Relevant information (RSSI values, ground station voltage, link status) displayed on LCD
+* Relevant information (RSSI values, ground station voltage, link status, status messages) displayed on LCD
 * Mode and protocol switching on the fly
 * Error detection and correction for AeroQuad protocol
+* Full integration of GPS and compass - no need to worry where and in which direction to place the ground station
 
 
 ### Credits
 
-* AeroQuad project - GPS libraries and AeroQuad communication (http://aeroquad.com/)
+* AeroQuad project - I2C/GPS libraries and AeroQuad communication (http://aeroquad.com/)
 * C-OSD project - UART setup and Mikrokopter communication (http://www.mylifesucks.de/oss/c-osd/)
 * Ghettostation project - GPS tracking algorithm (https://github.com/KipK/Ghettostation)
 * Love Electronics (loveelectronics.co.uk) / bildr.org - HMC5883L library (http://bildr.org/2012/02/hmc5883l_arduino/)
