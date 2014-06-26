@@ -7,6 +7,7 @@
 * Two wireless modules with serial interface (e.g. Wi232, HR.868), one for ground station, one for multicopter
 * uBlox GPS module for groundstation
 * HMC5883L compass module for ground station
+* 1.5K + 10K resistor for [voltage divider circuit](http://upload.wikimedia.org/wikipedia/commons/d/db/Resistive_divider.png) (connect V_out to A2, see below)
 
 
 ### Wiring
