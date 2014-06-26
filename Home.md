@@ -13,9 +13,11 @@
 
 
 ### Features
-Two different tracking modes:
-* RSSI-based tracking: Always tries to increase the receiver's RSSI value by moving the antenna around finding the best direction, indepent from air vehicle and protocol
-* GPS-based tracking: Always positions the antenna so that it points directly to the mutlicopter providing the highest video link quality. Supported protocols: AeroQuad (v3.2) and Mikrokopter (v2.06)
+* Two different tracking modes:
+1.  RSSI-based tracking: Always tries to increase the receiver's RSSI value by moving the antenna around finding the best direction, indepent from air vehicle and protocol
+2.  GPS-based tracking: Always positions the antenna so that it points directly to the mutlicopter providing the highest video link quality. Supported protocols: AeroQuad (v3.2) and Mikrokopter (v2.06)
+* Relevant information (RSSI values, ground station voltage, link status) displayed on LCD
+
 
 
 ### Credits
