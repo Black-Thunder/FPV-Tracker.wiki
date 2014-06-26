@@ -14,15 +14,20 @@
 
 ### Features
 * Two different tracking modes:
+
 1.  RSSI-based tracking: Always tries to increase the receiver's RSSI value by moving the antenna around finding the best direction, indepent from air vehicle and protocol
 2.  GPS-based tracking: Always positions the antenna so that it points directly to the mutlicopter providing the highest video link quality. Supported protocols: AeroQuad (v3.2) and Mikrokopter (v2.06)
-* Relevant information (RSSI values, ground station voltage, link status) displayed on LCD
 
+* Voltage measurement of ground station's LiPo
+* Relevant information (RSSI values, ground station voltage, link status) displayed on LCD
+* Mode and protocol switching on the fly
+* Error detection and correction for AeroQuad protocol
 
 
 ### Credits
 
-* AeroQuad project - GPS libraries (http://aeroquad.com/)
+* AeroQuad project - GPS libraries and AeroQuad communication (http://aeroquad.com/)
+* C-OSD project - UART setup and Mikrokopter communication (http://www.mylifesucks.de/oss/c-osd/)
 * Ghettostation project - GPS tracking algorithm (https://github.com/KipK/Ghettostation)
 * Love Electronics (loveelectronics.co.uk) / bildr.org - HMC5883L library (http://bildr.org/2012/02/hmc5883l_arduino/)
 * Michael Heck - RSSI tracking algorithm (http://www.michael-heck.net/index.php/fpvmenu/diversity-a-antennentracker)
