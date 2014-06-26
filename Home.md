@@ -1,7 +1,7 @@
 ### Requirements
 * Arduino Mega 1280/2560
 * LCD 20x4 (e.g. HD44780)
-* Two 2-position switches for selecting mode and protocol
+* Two 2-position switches for selecting mode and protocol + two 10K resistors + one potentiometer
 * Two standard analog servos
 * Two video receivers with RSSI output
 * Two wireless modules with serial interface (e.g. Wi232, HR.868), one for ground station, one for multicopter
