@@ -11,6 +11,7 @@
 
 ### Wiring
 
+![](https://dl.dropboxusercontent.com/s/six59ux500cmc6i/FPV%20Tracker%20Schaltplan.png)
 
 ### Features
 * Two different tracking modes:
