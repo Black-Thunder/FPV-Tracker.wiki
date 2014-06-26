@@ -1,8 +1,20 @@
 ### Requirements
 * Arduino Mega 1280/2560
 * LCD 20x4 (e.g. HD44780)
+* Two 2-position switches for selecting mode and protocol
+* Two standard analog servos
+* Two video receivers with RSSI output
+* Two wireless modules with serial interface (e.g. Wi232, HR.868), one for ground station, one for multicopter
+* uBlox GPS module for groundstation
+* HMC5883L compass module for ground station
 
 ### Wiring
+
+### Features
+* Two different tracking modes:
+**RSSI-based tracking: Always tries to increase the receiver's RSSI value by moving the antenna around finding the best direction, indepent from air vehicle and protocol
+**GPS-based tracking: Always positions the antenna so that it points directly to the mutlicopter, supported protocols: AeroQuad (v3.2) and Mikrokopter (v2.06)
+
 
 ### Credits
 
