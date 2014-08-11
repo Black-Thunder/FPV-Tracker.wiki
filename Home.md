@@ -1,13 +1,13 @@
 ### Requirements
-* Arduino Mega 1280/2560
-* LCD 20x4 (e.g. HD44780)
-* Two 2-position switches for selecting mode and protocol + two 10K resistors + one potentiometer
+* Arduino Mega 1280/2560 or Arduino Pro Mini 5V/16MHz
+* LCD 20x4 (e.g. HD44780) - only in combination with Arduino Mega
+* Two 2-position switches for selecting mode and protocol + two 10K resistors + one potentiometer - only in combination with Arduino Mega
 * Two standard analog servos
-* Two video receivers with RSSI output
+* One or two video receivers with RSSI output
 * Two wireless modules with serial interface (e.g. Wi232, HR.868), one for ground station, one for multicopter
-* uBlox GPS module for groundstation
-* HMC5883L compass module for ground station
-* 1.5K + 10K resistor for [voltage divider circuit](http://upload.wikimedia.org/wikipedia/commons/d/db/Resistive_divider.png) (connect V_out to A2, see below)
+* uBlox GPS module for groundstation - only in combination with Arduino Mega
+* HMC5883L compass module for ground station - only in combination with Arduino Mega
+* 1.5K + 10K resistor for [voltage divider circuit](http://upload.wikimedia.org/wikipedia/commons/d/db/Resistive_divider.png) (connect V_out to A2, see below) - only in combination with Arduino Mega
 
 
 ### Wiring
@@ -20,13 +20,13 @@
 * Two different tracking modes:
 
 1.  RSSI-based tracking: Always tries to increase the receiver's RSSI value by moving the antenna around finding the best direction, indepent from air vehicle and protocol
-2.  GPS-based tracking: Always positions the antenna so that it points directly to the mutlicopter providing the highest video link quality. Supported protocols: AeroQuad (v3.2) and Mikrokopter (v2.06)
+2.  GPS-based tracking: Always positions the antenna so that it points directly to the mutlicopter providing the highest video link quality. Supported protocols: AeroQuad (v3.2) and Mikrokopter (v2.06) - only in combination with Arduino Mega
 
-* Voltage measurement of ground station's LiPo
-* Relevant information (RSSI values, ground station voltage, link status, status messages) displayed on LCD
-* Mode and protocol switching on the fly
-* Error detection and correction for AeroQuad protocol
-* Full integration of GPS and compass - no need to worry where and in which direction to place the ground station
+* Voltage measurement of ground station's LiPo - only in combination with Arduino Mega
+* Relevant information (RSSI values, ground station voltage, link status, status messages) displayed on LCD - only in combination with Arduino Mega
+* Mode and protocol switching on the fly - only in combination with Arduino Mega
+* Error detection and correction for AeroQuad protocol - only in combination with Arduino Mega
+* Full integration of GPS and compass - no need to worry where and in which direction to place the ground station - only in combination with Arduino Mega
 
 
 ### Credits
