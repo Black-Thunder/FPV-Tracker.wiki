@@ -1,6 +1,6 @@
 ### Requirements
 * Arduino Mega 1280/2560 or Arduino Pro Mini 5V/16MHz
-* LCD 20x4 (e.g. HD44780) - only in combination with Arduino Mega
+* LCD 20x4 (e.g. HD44780) or LCD 16x2
 * Two 2-position switches for selecting mode and protocol + two 10K resistors + one potentiometer - only in combination with Arduino Mega
 * Two standard analog servos
 * One or two video receivers with RSSI output
@@ -23,7 +23,7 @@
 2.  GPS-based tracking: Always positions the antenna so that it points directly to the mutlicopter providing the highest video link quality. Supported protocols: AeroQuad (v3.2) and Mikrokopter (v2.06) - only in combination with Arduino Mega
 
 * Voltage measurement of ground station's LiPo - only in combination with Arduino Mega
-* Relevant information (RSSI values, ground station voltage, link status, status messages) displayed on LCD - only in combination with Arduino Mega
+* Relevant information (RSSI values, ground station voltage, link status, status messages) displayed on LCD
 * Mode and protocol switching on the fly - only in combination with Arduino Mega
 * Error detection and correction for AeroQuad protocol - only in combination with Arduino Mega
 * Full integration of GPS and compass - no need to worry where and in which direction to place the ground station - only in combination with Arduino Mega
