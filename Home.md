@@ -1,3 +1,5 @@
+Disclaimer: This project is primarily intended for private use. I take no responsibility if the functionality provided here doesn't work as expected. Use at your own risk!
+
 ### Requirements
 * Arduino Mega 1280/2560 or Arduino Pro Mini 5V/16MHz
 * LCD 20x4 (e.g. HD44780) or LCD 16x2
