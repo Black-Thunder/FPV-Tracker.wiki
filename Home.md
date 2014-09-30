@@ -11,7 +11,7 @@
 
 
 ### Wiring
-
+Arduino Mega (pin-compatible with Arduino Mini):
 [High resolution](https://dl.dropboxusercontent.com/s/six59ux500cmc6i/FPV%20Tracker%20Schaltplan.png)
 
 ![](https://dl.dropboxusercontent.com/s/six59ux500cmc6i/FPV%20Tracker%20Schaltplan.png)
