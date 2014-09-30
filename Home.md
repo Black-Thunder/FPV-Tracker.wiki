@@ -7,7 +7,7 @@
 * Two wireless modules with serial interface (e.g. Wi232, HR.868), one for ground station, one for multicopter
 * uBlox GPS module for groundstation - only in combination with Arduino Mega
 * HMC5883L compass module for ground station - only in combination with Arduino Mega
-* 1.5K + 10K resistor for [voltage divider circuit](http://upload.wikimedia.org/wikipedia/commons/d/db/Resistive_divider.png) (connect V_out to A2, see below) - only in combination with Arduino Mega
+* 1.5K + 10K resistor for [voltage divider circuit](http://upload.wikimedia.org/wikipedia/commons/d/db/Resistive_divider.png) (connect V_out to A2, see below)
 
 
 ### Wiring
@@ -22,7 +22,7 @@
 1.  RSSI-based tracking: Always tries to increase the receiver's RSSI value by moving the antenna around finding the best direction, indepent from air vehicle and protocol
 2.  GPS-based tracking: Always positions the antenna so that it points directly to the mutlicopter providing the highest video link quality. Supported protocols: AeroQuad (v3.2) and Mikrokopter (v2.06) - only in combination with Arduino Mega
 
-* Voltage measurement of ground station's LiPo - only in combination with Arduino Mega
+* Voltage measurement of ground station's LiPo
 * Relevant information (RSSI values, ground station voltage, link status, status messages) displayed on LCD
 * Mode and protocol switching on the fly - only in combination with Arduino Mega
 * Error detection and correction for AeroQuad protocol - only in combination with Arduino Mega
