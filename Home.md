@@ -22,7 +22,7 @@ Arduino Mega (pin-compatible with Arduino Mini):
 * Two different tracking modes:
 
 1.  RSSI-based tracking: Always tries to increase the receiver's RSSI value by moving the antenna around finding the best direction, indepent from air vehicle and protocol
-2.  GPS-based tracking: Always positions the antenna so that it points directly to the mutlicopter providing the highest video link quality. Supported protocols: AeroQuad (v3.2) and Mikrokopter (v2.06) - only in combination with Arduino Mega
+2.  GPS-based tracking: Always positions the antenna so that it points directly to the mutlicopter providing the highest video link quality. Supported protocols: AeroQuad (v3.2) and Mikrokopter (v2.08) - only in combination with Arduino Mega
 
 * Voltage measurement of ground station's LiPo
 * Relevant information (RSSI values, ground station voltage, link status, status messages) displayed on LCD
