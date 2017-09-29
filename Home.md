@@ -14,9 +14,10 @@ Disclaimer: This project is primarily intended for private use. I take no respon
 
 ### Wiring
 Arduino Mega (pin-compatible with Arduino Mini):
-[High resolution](https://dl.dropboxusercontent.com/s/six59ux500cmc6i/FPV%20Tracker%20Schaltplan.png)
+[High resolution](https://user-images.githubusercontent.com/972581/31016636-c48e4a04-a525-11e7-85d7-594bb78a2ca1.png)
 
-![](https://dl.dropboxusercontent.com/s/six59ux500cmc6i/FPV%20Tracker%20Schaltplan.png)
+![FPV Tracker schematics](https://user-images.githubusercontent.com/972581/31016636-c48e4a04-a525-11e7-85d7-594bb78a2ca1.png)
+
 
 ### Features
 * Two different tracking modes:
